@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "272403916845",
+    "project_id": "live-score-app-88973",
+    "storage_bucket": "live-score-app-88973.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272403916845:android:20d1c7f850245ca05030a4",
+        "android_client_info": {
+          "package_name": "com.example.live_scorrer_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBPha6snAnRTWpsmhRCyGykdJ0c6XhWic"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
